@@ -28,5 +28,6 @@ Detailed project report is available as:
 EV_Market_Forecast_Report.pdf
 
 ## Developed By
-Prasad Gudaghe  
+Sarthak Gawali  
+
 Electronics and Computer Engineering
